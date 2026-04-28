@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Study Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>AI Study Assistant</h1>
+    <p>Paste your notes or content and generate a short summary.</p>
+
+    <textarea id="notesInput" placeholder="Paste your study notes or content here..."></textarea>
+
+    <button onclick="generateSummary()">Generate Summary</button>
+
+    <div class="output">
+      <h2>Summary</h2>
+      <p id="summaryText">Your summary will appear here.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
