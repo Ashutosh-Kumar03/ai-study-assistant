@@ -15,7 +15,7 @@ body {
 
 h1 {
   text-align: center;
-  color: #38bdf8;
+  color: #2eade3;
 }
 
 textarea {
@@ -31,7 +31,7 @@ textarea {
 button {
   width: 100%;
   padding: 14px;
-  background: #38bdf8;
+  background: #1aec0f;
   border: none;
   border-radius: 10px;
   font-weight: bold;
